@@ -123,6 +123,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
     echo "$n: $(grep -rl "$n\|${n#principle-}" pstack/skills --include='*.md' | grep -v "$p" | wc -l)"
   done
   ```
+  이 검색은 kebab-case 이름만 잡는다. `poteto-mode`의 원칙 인덱스는 `Attack the Premise`처럼 Title Case로 쓰여 있어서 여기서 빠지므로 따로 확인한다.
 - [ ] 원칙 × 사용처 매트릭스를 만든다. 아무 데서도 부르지 않는 원칙이 있으면 표시한다.
 - [ ] 원칙끼리 충돌하는 경우를 찾는다. 예: `exhaust-the-design-space`(시안 2~3개) vs `laziness-protocol`(최소 변경)
 
