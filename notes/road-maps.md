@@ -366,7 +366,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 
 ## 진행 상황
 
-- [ ] Phase 0
+- [x] Phase 0 ([00-overview.md](./00-overview.md))
 - [ ] Phase 1
 - [ ] Phase 2
 - [ ] Phase 3
