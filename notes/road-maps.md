@@ -70,24 +70,24 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 **노트**: `01-poteto-mode.md`
 
 ### 읽을 것
-- [ ] `pstack/skills/poteto-mode/SKILL.md` (110줄, 한 줄씩)
-- [ ] `pstack/skills/poteto-mode/worker.md`
-- [ ] `pstack/agents/poteto-agent.md`
-- [ ] `pstack/agents/comment-sicko.md`
-- [ ] `pstack/skills/poteto-mode/references/bugbot-triage.md`
+- [x] `pstack/skills/poteto-mode/SKILL.md` (110줄, 한 줄씩)
+- [x] `pstack/skills/poteto-mode/worker.md`
+- [x] `pstack/agents/poteto-agent.md`
+- [x] `pstack/agents/comment-sicko.md`
+- [x] `pstack/skills/poteto-mode/references/bugbot-triage.md`
 
 ### 할 일
-- [ ] `SKILL.md`의 섹션별로 규칙을 전부 뽑아서 표로 만든다. 섹션은 Non-negotiables, Principles, Autonomy, Subagents, Writing the reply, Playbooks다.
+- [x] `SKILL.md`의 섹션별로 규칙을 전부 뽑아서 표로 만든다. 섹션은 Non-negotiables, Principles, Autonomy, Subagents, Writing the reply, Playbooks다.
 
   | 규칙 | 막으려는 실패 | 강제 방식 (문장/구조/코드) | 근거 |
   |---|---|---|---|
 
-- [ ] 60개 스킬의 프론트매터에서 `disable-model-invocation` 값을 조사한다. 현재 확인된 바로는 `setup-pstack` 하나만 예외다.
-- [ ] 위 제약 때문에 생긴 우회 장치를 정리한다.
+- [x] 60개 스킬의 프론트매터에서 `disable-model-invocation` 값을 조사한다. 현재 확인된 바로는 `setup-pstack` 하나만 예외다.
+- [x] 위 제약 때문에 생긴 우회 장치를 정리한다.
   - `worker.md`: 킥오프 첫 줄에 "이 파일을 읽어라"를 강제하고, 하위 에이전트로 재귀 전파
   - `poteto-agent`: 작업 전에 `poteto-mode/SKILL.md`를 통째로 읽게 함
-- [ ] 모델 배정 규칙을 정리한다. 역할별 기본 모델, xhigh 상한, Fable 예외 조건, 다른 벤더 심사자, 슬러그가 거부될 때의 대체 순서.
-- [ ] 자율성 규칙을 정리한다. 묻지 않고 하는 일과 반드시 멈추는 일 네 가지.
+- [x] 모델 배정 규칙을 정리한다. 역할별 기본 모델, xhigh 상한, Fable 예외 조건, 다른 벤더 심사자, 슬러그가 거부될 때의 대체 순서.
+- [x] 자율성 규칙을 정리한다. 묻지 않고 하는 일과 반드시 멈추는 일 네 가지.
 
 ### 확인 질문
 - 원칙을 처음부터 다 읽지 않고, 인덱스만 들고 있다가 필요할 때 읽게 한 이유는?
@@ -367,7 +367,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 ## 진행 상황
 
 - [x] Phase 0 ([00-overview.md](./00-overview.md))
-- [ ] Phase 1
+- [x] Phase 1 ([01-poteto-mode.md](./01-poteto-mode.md))
 - [ ] Phase 2
 - [ ] Phase 3
 - [ ] Phase 4
