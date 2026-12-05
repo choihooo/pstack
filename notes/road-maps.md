@@ -1,5 +1,6 @@
 # pstack 분석 로드맵
 
+> 링크: 번역된 스킬·플레이북·에이전트는 한글판(`pstack-ko/`)으로, 번역 안 된 파일(가이드, references, 스크립트)은 원본으로 연결해요. 한글판은 원본과 줄 번호를 맞춰 뒀어요(`unslop`, `automate-me`, `make-bot-ui` 세 파일만 1~2줄 어긋남).
 ## 목표
 
 pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지를 할 수 있게 되는 것이 목표다.
@@ -16,11 +17,11 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 | 플레이북 | 22개 | `pstack/skills/poteto-mode/playbooks/` |
 | 에이전트 | 2개 (`poteto-agent`, `comment-sicko`) | `pstack/agents/` |
 | 가이드 | 10장 | `pstack/docs/guide/` |
-| 하네스 문서 | Claude Code 대응표 | `pstack/docs/harness/claude-code.md` |
+| 하네스 문서 | Claude Code 대응표 | [`pstack/docs/harness/claude-code.md`](../pstack/docs/harness/claude-code.md) |
 | 스크립트 | `bootstrap.ts`, `watch-pr/`, `worktree-audit.sh` | `pstack/skills/poteto-mode/scripts/` |
 | 자동화 팩 | benny (Cursor 전용) | `pstack/automations/benny/` |
 | 생성기 | harness 사본 생성, 문서 검사 | `scripts/` |
-| 커밋 | 184개 (2026-05-22 ~ 2026-12-04), `poteto-mode/SKILL.md`만 50개 | git history |
+| 커밋 | 184개 (2026-05-22 ~ 2026-12-04), [`poteto-mode/SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md)만 50개 | git history |
 
 ## 공통 규칙
 
@@ -44,11 +45,11 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 **노트**: `00-overview.md`
 
 ### 읽을 것
-- [ ] `pstack/README.md`
-- [ ] `pstack/docs/guide/README.md`
-- [ ] `pstack/docs/guide/01-setup.md`
-- [ ] `pstack/docs/guide/02-poteto-mode.md`
-- [ ] `pstack/plugin.json`, `.cursor-plugin/` 설정
+- [ ] [`pstack/README.md`](../pstack/README.md)
+- [ ] [`pstack/docs/guide/README.md`](../pstack/docs/guide/README.md)
+- [ ] [`pstack/docs/guide/01-setup.md`](../pstack/docs/guide/01-setup.md)
+- [ ] [`pstack/docs/guide/02-poteto-mode.md`](../pstack/docs/guide/02-poteto-mode.md)
+- [ ] [`pstack/plugin.json`](../pstack/plugin.json), `.cursor-plugin/` 설정
 
 ### 할 일
 - [ ] 구성 요소 4종(스킬, 플레이북, 원칙, 에이전트)을 한 문장씩 정의한다.
@@ -70,22 +71,22 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 **노트**: `01-poteto-mode.md`
 
 ### 읽을 것
-- [x] `pstack/skills/poteto-mode/SKILL.md` (110줄, 한 줄씩)
-- [x] `pstack/skills/poteto-mode/worker.md`
-- [x] `pstack/agents/poteto-agent.md`
-- [x] `pstack/agents/comment-sicko.md`
-- [x] `pstack/skills/poteto-mode/references/bugbot-triage.md`
+- [x] [`pstack/skills/poteto-mode/SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md) (110줄, 한 줄씩)
+- [x] [`pstack/skills/poteto-mode/worker.md`](../pstack-ko/skills/poteto-mode/worker.md)
+- [x] [`pstack/agents/poteto-agent.md`](../pstack-ko/agents/poteto-agent.md)
+- [x] [`pstack/agents/comment-sicko.md`](../pstack-ko/agents/comment-sicko.md)
+- [x] [`pstack/skills/poteto-mode/references/bugbot-triage.md`](../pstack/skills/poteto-mode/references/bugbot-triage.md)
 
 ### 할 일
-- [x] `SKILL.md`의 섹션별로 규칙을 전부 뽑아서 표로 만든다. 섹션은 Non-negotiables, Principles, Autonomy, Subagents, Writing the reply, Playbooks다.
+- [x] [`SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md)의 섹션별로 규칙을 전부 뽑아서 표로 만든다. 섹션은 Non-negotiables, Principles, Autonomy, Subagents, Writing the reply, Playbooks다.
 
   | 규칙 | 막으려는 실패 | 강제 방식 (문장/구조/코드) | 근거 |
   |---|---|---|---|
 
 - [x] 60개 스킬의 프론트매터에서 `disable-model-invocation` 값을 조사한다. 현재 확인된 바로는 `setup-pstack` 하나만 예외다.
 - [x] 위 제약 때문에 생긴 우회 장치를 정리한다.
-  - `worker.md`: 킥오프 첫 줄에 "이 파일을 읽어라"를 강제하고, 하위 에이전트로 재귀 전파
-  - `poteto-agent`: 작업 전에 `poteto-mode/SKILL.md`를 통째로 읽게 함
+  - [`worker.md`](../pstack-ko/skills/poteto-mode/worker.md): 킥오프 첫 줄에 "이 파일을 읽어라"를 강제하고, 하위 에이전트로 재귀 전파
+  - `poteto-agent`: 작업 전에 [`poteto-mode/SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md)를 통째로 읽게 함
 - [x] 모델 배정 규칙을 정리한다. 역할별 기본 모델, xhigh 상한, Fable 예외 조건, 다른 벤더 심사자, 슬러그가 거부될 때의 대체 순서.
 - [x] 자율성 규칙을 정리한다. 묻지 않고 하는 일과 반드시 멈추는 일 네 가지.
 
@@ -108,15 +109,15 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 ### 읽을 것
 `pstack/skills/principle-*/SKILL.md` 24개. 각각 10~20줄이다. `poteto-mode`의 그룹 순서대로 읽는다.
 
-- [ ] **Core (10)**: laziness-protocol, foundational-thinking, redesign-from-first-principles, attack-the-premise, subtract-before-you-add, minimize-reader-load, outcome-oriented-execution, experience-first, exhaust-the-design-space, build-the-lever
-- [ ] **Architecture (6)**: model-the-domain, boundary-discipline, type-system-discipline, make-operations-idempotent, migrate-callers-then-delete-legacy-apis, separate-before-serializing-shared-state
-- [ ] **Verification (5)**: prove-it-works, fix-root-causes, sequence-verifiable-units, test-behavior-not-implementation, explain-the-number
-- [ ] **Delegation (2)**: guard-the-context-window, never-block-on-the-human
-- [ ] **Meta (1)**: encode-lessons-in-structure
+- [x] **Core (10)**: laziness-protocol, foundational-thinking, redesign-from-first-principles, attack-the-premise, subtract-before-you-add, minimize-reader-load, outcome-oriented-execution, experience-first, exhaust-the-design-space, build-the-lever
+- [x] **Architecture (6)**: model-the-domain, boundary-discipline, type-system-discipline, make-operations-idempotent, migrate-callers-then-delete-legacy-apis, separate-before-serializing-shared-state
+- [x] **Verification (5)**: prove-it-works, fix-root-causes, sequence-verifiable-units, test-behavior-not-implementation, explain-the-number
+- [x] **Delegation (2)**: guard-the-context-window, never-block-on-the-human
+- [x] **Meta (1)**: encode-lessons-in-structure
 
 ### 할 일
-- [ ] 원칙마다 세 줄로 요약한다: 언제 적용하나 / 무엇을 하라는가 / 반례.
-- [ ] 원칙을 실제로 불러 쓰는 곳을 찾는다.
+- [x] 원칙마다 세 줄로 요약한다: 언제 적용하나 / 무엇을 하라는가 / 반례.
+- [x] 원칙을 실제로 불러 쓰는 곳을 찾는다.
   ```bash
   for p in pstack/skills/principle-*/; do
     n=$(basename $p)
@@ -124,8 +125,8 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
   done
   ```
   이 검색은 kebab-case 이름만 잡는다. `poteto-mode`의 원칙 인덱스는 `Attack the Premise`처럼 Title Case로 쓰여 있어서 여기서 빠지므로 따로 확인한다.
-- [ ] 원칙 × 사용처 매트릭스를 만든다. 아무 데서도 부르지 않는 원칙이 있으면 표시한다.
-- [ ] 원칙끼리 충돌하는 경우를 찾는다. 예: `exhaust-the-design-space`(시안 2~3개) vs `laziness-protocol`(최소 변경)
+- [x] 원칙 × 사용처 매트릭스를 만든다. 아무 데서도 부르지 않는 원칙이 있으면 표시한다.
+- [x] 원칙끼리 충돌하는 경우를 찾는다. 예: `exhaust-the-design-space`(시안 2~3개) vs `laziness-protocol`(최소 변경)
 
 ### 확인 질문
 - 충돌하는 원칙 쌍이 있을 때 어느 쪽이 이기는가? 그 규칙은 어디에 쓰여 있나?
@@ -231,7 +232,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 - [ ] **설정·도움말**: `setup-pstack`, `poteto-help`
 - [ ] **기타**: `benchmark-checklist`, `typescript-best-practices`, `make-bot-ui`
 
-`statechart`는 파일이 498개다. `SKILL.md`와 폴더 구조만 보고 나머지는 훑는다.
+`statechart`는 파일이 498개다. [`SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md)와 폴더 구조만 보고 나머지는 훑는다.
 
 ### 할 일
 - [ ] 스킬마다 한 줄 요약과 "언제 직접 부르나"를 쓴다.
@@ -255,12 +256,12 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 **노트**: `06-infra.md`
 
 ### 읽을 것
-- [ ] `pstack/skills/poteto-mode/scripts/bootstrap.ts`, `package.json`
+- [ ] [`pstack/skills/poteto-mode/scripts/bootstrap.ts`](../pstack/skills/poteto-mode/scripts/bootstrap.ts), `package.json`
 - [ ] `pstack/skills/poteto-mode/scripts/watch-pr/`: `cli.ts`, `github.ts`, `policy.ts`, `render.ts`, `types.ts`, 테스트 파일들
-- [ ] `pstack/skills/poteto-mode/scripts/worktree-audit.sh`
-- [ ] `scripts/generate-pstack-harness-trees.mjs`
-- [ ] `scripts/check-pstack-docs.mjs`
-- [ ] `pstack/docs/harness/claude-code.md`
+- [ ] [`pstack/skills/poteto-mode/scripts/worktree-audit.sh`](../pstack/skills/poteto-mode/scripts/worktree-audit.sh)
+- [ ] [`scripts/generate-pstack-harness-trees.mjs`](../scripts/generate-pstack-harness-trees.mjs)
+- [ ] [`scripts/check-pstack-docs.mjs`](../scripts/check-pstack-docs.mjs)
+- [ ] [`pstack/docs/harness/claude-code.md`](../pstack/docs/harness/claude-code.md)
 - [ ] `pstack/automations/benny/` (README와 `FOR_AGENTS.md`만)
 
 ### 할 일
@@ -270,7 +271,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
   diff -r pstack/skills harness/pstack/claude-code/skills | head -50
   ```
 - [ ] 하네스마다 달라지는 부분과 어디서나 같은 부분을 표로 나눈다.
-- [ ] `check-pstack-docs.mjs`가 검사하는 규칙을 정리한다. 문서에 쓰인 규칙을 코드로 강제하는 사례다.
+- [ ] [`check-pstack-docs.mjs`](../scripts/check-pstack-docs.mjs)가 검사하는 규칙을 정리한다. 문서에 쓰인 규칙을 코드로 강제하는 사례다.
 
 ### 확인 질문
 - pstack에서 **코드로** 강제되는 규칙은 무엇이고, **문장으로만** 강제되는 규칙은 무엇인가?
@@ -291,7 +292,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
   ```bash
   git log --reverse --format='%ad %h %s' --date=short
   ```
-- [ ] `poteto-mode/SKILL.md`의 변경 50개를 추적한다.
+- [ ] [`poteto-mode/SKILL.md`](../pstack-ko/skills/poteto-mode/SKILL.md)의 변경 50개를 추적한다.
   ```bash
   git log --reverse --oneline -- pstack/skills/poteto-mode/SKILL.md
   git log -p --follow -- pstack/skills/poteto-mode/SKILL.md
@@ -322,7 +323,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 ### 할 일
 - [ ] **설계 패턴 카탈로그**를 만든다. 패턴마다 이름, 문제, 해법, pstack 안의 위치, 강제 방식을 적는다. 후보 패턴:
   - 지연 로딩 원칙 인덱스
-  - 킥오프 첫 줄에 계약서 읽기 강제 (`worker.md`)
+  - 킥오프 첫 줄에 계약서 읽기 강제 ([`worker.md`](../pstack-ko/skills/poteto-mode/worker.md))
   - 다른 벤더 심사자
   - 실행 전 선택 규칙 선언
   - 실행으로 증명된 발견만 남기기
@@ -368,7 +369,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 
 - [x] Phase 0 ([00-overview.md](./00-overview.md))
 - [x] Phase 1 ([01-poteto-mode.md](./01-poteto-mode.md))
-- [ ] Phase 2
+- [x] Phase 2 ([02-principles.md](./02-principles.md))
 - [ ] Phase 3
 - [ ] Phase 4
 - [ ] Phase 5
