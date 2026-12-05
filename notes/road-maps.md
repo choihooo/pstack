@@ -108,15 +108,15 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 ### 읽을 것
 `pstack/skills/principle-*/SKILL.md` 24개. 각각 10~20줄이다. `poteto-mode`의 그룹 순서대로 읽는다.
 
-- [ ] **Core (10)**: laziness-protocol, foundational-thinking, redesign-from-first-principles, attack-the-premise, subtract-before-you-add, minimize-reader-load, outcome-oriented-execution, experience-first, exhaust-the-design-space, build-the-lever
-- [ ] **Architecture (6)**: model-the-domain, boundary-discipline, type-system-discipline, make-operations-idempotent, migrate-callers-then-delete-legacy-apis, separate-before-serializing-shared-state
-- [ ] **Verification (5)**: prove-it-works, fix-root-causes, sequence-verifiable-units, test-behavior-not-implementation, explain-the-number
-- [ ] **Delegation (2)**: guard-the-context-window, never-block-on-the-human
-- [ ] **Meta (1)**: encode-lessons-in-structure
+- [x] **Core (10)**: laziness-protocol, foundational-thinking, redesign-from-first-principles, attack-the-premise, subtract-before-you-add, minimize-reader-load, outcome-oriented-execution, experience-first, exhaust-the-design-space, build-the-lever
+- [x] **Architecture (6)**: model-the-domain, boundary-discipline, type-system-discipline, make-operations-idempotent, migrate-callers-then-delete-legacy-apis, separate-before-serializing-shared-state
+- [x] **Verification (5)**: prove-it-works, fix-root-causes, sequence-verifiable-units, test-behavior-not-implementation, explain-the-number
+- [x] **Delegation (2)**: guard-the-context-window, never-block-on-the-human
+- [x] **Meta (1)**: encode-lessons-in-structure
 
 ### 할 일
-- [ ] 원칙마다 세 줄로 요약한다: 언제 적용하나 / 무엇을 하라는가 / 반례.
-- [ ] 원칙을 실제로 불러 쓰는 곳을 찾는다.
+- [x] 원칙마다 세 줄로 요약한다: 언제 적용하나 / 무엇을 하라는가 / 반례.
+- [x] 원칙을 실제로 불러 쓰는 곳을 찾는다.
   ```bash
   for p in pstack/skills/principle-*/; do
     n=$(basename $p)
@@ -124,8 +124,8 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
   done
   ```
   이 검색은 kebab-case 이름만 잡는다. `poteto-mode`의 원칙 인덱스는 `Attack the Premise`처럼 Title Case로 쓰여 있어서 여기서 빠지므로 따로 확인한다.
-- [ ] 원칙 × 사용처 매트릭스를 만든다. 아무 데서도 부르지 않는 원칙이 있으면 표시한다.
-- [ ] 원칙끼리 충돌하는 경우를 찾는다. 예: `exhaust-the-design-space`(시안 2~3개) vs `laziness-protocol`(최소 변경)
+- [x] 원칙 × 사용처 매트릭스를 만든다. 아무 데서도 부르지 않는 원칙이 있으면 표시한다.
+- [x] 원칙끼리 충돌하는 경우를 찾는다. 예: `exhaust-the-design-space`(시안 2~3개) vs `laziness-protocol`(최소 변경)
 
 ### 확인 질문
 - 충돌하는 원칙 쌍이 있을 때 어느 쪽이 이기는가? 그 규칙은 어디에 쓰여 있나?
@@ -368,7 +368,7 @@ pstack의 스킬 목록을 외우는 게 목표가 아니다. 다음 세 가지�
 
 - [x] Phase 0 ([00-overview.md](./00-overview.md))
 - [x] Phase 1 ([01-poteto-mode.md](./01-poteto-mode.md))
-- [ ] Phase 2
+- [x] Phase 2 ([02-principles.md](./02-principles.md))
 - [ ] Phase 3
 - [ ] Phase 4
 - [ ] Phase 5
